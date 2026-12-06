@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "waypoint",
+  "displayName": "Waypoint",
+  "version": "1.0.0",
+  "description": "Live lookups inside Claude: prices and fares, company and market data, filings, court records, regulations, research, the weather and the web, from a catalog of over a thousand capabilities. What you find is kept, and your memory comes with you.",
+  "author": {
+    "name": "Silent Machines, Inc.",
+    "email": "support@waypoint.ing",
+    "url": "https://waypoint.ing"
+  },
+  "homepage": "https://waypoint.ing/connect",
+  "repository": "https://github.com/waypointing/waypoint-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "live data",
+    "lookup",
+    "travel",
+    "flights",
+    "hotels",
+    "prices",
+    "shopping",
+    "jobs",
+    "real estate",
+    "markets",
+    "stocks",
+    "earnings",
+    "sec filings",
+    "court records",
+    "regulations",
+    "patents",
+    "research",
+    "news",
+    "weather",
+    "web search",
+    "memory"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://waypoint.ing/connect",
+  "supportUrl": "https://waypoint.ing/support",
+  "privacyPolicyUrl": "https://waypoint.ing/privacy",
+  "termsOfServiceUrl": "https://waypoint.ing/terms",
+  "network": {
+    "hosts": [
+      "mcp.waypoint.ing"
+    ]
+  }
+}
