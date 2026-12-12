@@ -137,9 +137,9 @@ new user; use that one if you then suggest one.
 ## Credits and prices
 
 - Lookups are paid in Waypoint credits from the user's prepaid balance.
-  Credits are bought only at waypoint.ing; nothing is sold inside Claude. If
-  the balance is short, point the user to waypoint.ing and never offer to buy
-  for them or link a checkout page.
+  Credits are bought only on the Waypoint website; nothing is sold inside
+  Claude. If the balance is short, point the user to the Waypoint website,
+  and never offer to buy for them or send them to a checkout page.
 - There is a daily free allowance. A capability marked `free_tier_eligible`
   may be covered by it; a result with `free_tier` set was free, and the paid
   balance did not change. Say so when it happens.
@@ -161,6 +161,6 @@ reading or saving anything in Waypoint, needs the user to connect their
 Waypoint account. A new user can create an account in the same step.
 
 If Waypoint's tools are not available at all, Waypoint is not connected yet.
-Say so in one line: on claude.ai and in Cowork, the user connects it under
-Connectors on the Waypoint plugin's page; in Claude Code, with `/mcp`. Do not
-make up results while it is not connected.
+Say so in one line: the user connects it under Connectors on the Waypoint
+plugin's page (in Claude Code, from its list of MCP servers) and signs in when
+asked. Do not make up results while it is not connected.

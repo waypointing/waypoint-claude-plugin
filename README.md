@@ -19,18 +19,16 @@ plans and drafts you ask Claude to save, for any assistant you connect.
   `using-waypoint` (find, price, run and report lookups; use your saved memory
   and Library) and `get-started` (a new user's first lookup, and how credits
   work).
-- One remote MCP server reference, `https://mcp.waypoint.ing/mcp`, in
-  `.mcp.json`.
+- One remote MCP server, `https://mcp.waypoint.ing/mcp`.
 
-There is no local code: no scripts, hooks, commands, agents, binaries or
-downloads.
+There is no local code to run.
 
 ## What it sends, and where
 
 - Tool calls go to `https://mcp.waypoint.ing/mcp` over HTTPS. That is the
   only destination.
 - Signing in goes through Waypoint's own OAuth sign-in at `waypoint.ing` when
-  you connect. The plugin holds no keys or credentials.
+  you connect. The plugin stores nothing secret.
 - Waypoint stores the inputs of each lookup, the results you keep, and the
   facts and documents you ask it to remember, in your Waypoint account.
   Waypoint never receives your conversation, only what Claude sends in a tool
@@ -48,16 +46,15 @@ balance of Waypoint credits. Credits are bought only at
 [waypoint.ing](https://waypoint.ing/pricing), never inside Claude, and the
 plugin never asks for payment details. You agree to spending once, when you
 connect, and Claude also shows its own approval prompt before a tool runs,
-following your Claude settings. Every paid result reports what it cost and the
+following how you have set up Claude. Every paid result reports what it cost and the
 balance left.
 
-## Setup
+## Getting started
 
-1. Install the Waypoint plugin.
-2. Connect Waypoint: on claude.ai and in Cowork, open the plugin's page and
-   connect Waypoint under Connectors; in Claude Code, run `/mcp` and sign in.
-3. Ask a question that needs live data, for example what a return flight from
-   London to New York costs next month.
+Connect Waypoint under Connectors on the plugin's page (in Claude Code, from
+its list of MCP servers), and sign in when asked.
+Then ask a question that needs live data, for example what a return flight
+from London to New York costs next month.
 
 If you already added Waypoint as a connector, the plugin uses the same server,
 so you see one set of Waypoint tools.

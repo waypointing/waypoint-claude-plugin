@@ -12,11 +12,11 @@ capability, use it.
 
 ## If Waypoint is not connected
 
-If none of the tools below are available, the user has installed the plugin
-but not connected Waypoint yet. Say so in one line and tell them where to
-connect it: on claude.ai and in Cowork, under Connectors on the Waypoint
-plugin's page; in Claude Code, with `/mcp`. Never guess or make up a result
-that a lookup would have given.
+If none of the tools below are available, the user has added the plugin but
+not connected Waypoint yet. Say so in one line and tell them to connect it
+under Connectors on the Waypoint plugin's page (in Claude Code, from its list
+of MCP servers), then sign in when asked. Never guess or make up a result that
+a lookup would have given.
 
 ## The flow
 
@@ -99,8 +99,8 @@ trying to do, with no personal data.
     When the user asks to keep an attached text file in Waypoint, save its
     contents with `save_note` as `input.text` (up to 12,000 characters), and
     tell the user that spreadsheets, zips and longer files are uploaded from
-    My data at waypoint.ing. Never say the file itself was uploaded when only
-    its text was saved, and never write a file link yourself.
+    My data on the Waypoint website. Never say the file itself was uploaded
+    when only its text was saved, and never make up a file address yourself.
   - Follow the save result's `next_step` for where the user can see what was
     saved.
 - **Deleting and forgetting.** `delete_record` removes kept results from the
@@ -108,7 +108,7 @@ trying to do, with no personal data.
   a Library row (from `records`) with every kept copy behind it, pass the
   row's `key` as `input.key`; `input.record_id` is one kept result's id (a
   UUID), never a row's key. A deleted result can be restored for 30 days in
-  Settings on waypoint.ing; a forgotten fact is gone.
+  Settings on the Waypoint website; a forgotten fact is gone.
 
 ## Talking to the user
 
@@ -124,9 +124,10 @@ trying to do, with no personal data.
   Follow `next_step` whenever it is present.
 - Report only `credits_remaining` and `get_balance` as the user's balance.
   Credit figures inside a capability's data belong to someone else.
-- If the balance is too low, say so plainly and point to waypoint.ing to add
-  credits. Credits are bought only there; nothing is sold inside Claude. Never
-  offer to buy credits for the user and never link a checkout page.
+- If the balance is too low, say so plainly and point to the Waypoint website
+  to add credits. Credits are bought only there; nothing is sold inside
+  Claude. Never offer to buy credits for the user and never send them to a
+  checkout page.
 - Some results carry a source attribution. Keep it with the data when you
   quote it.
 
